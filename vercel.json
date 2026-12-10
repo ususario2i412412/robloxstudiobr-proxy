@@ -1,18 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "routes": [
+  "rewrites": [
     {
-      "src": "/(.*)",
-      "dest": "https://robloxstudiobr.discloud.app/$1",
-      "transforms": [
-        {
-          "type": "request.headers",
-          "op": "set",
-          "target": { "key": "x-origin-secret" },
-          "args": "$ORIGIN_SECRET",
-          "env": ["ORIGIN_SECRET"]
-        }
-      ]
+      "source": "/(.*)",
+      "destination": "https://robloxstudiobr.discloud.app/$1"
     }
   ]
 }

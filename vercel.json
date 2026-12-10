@@ -2,8 +2,8 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     {
-      "source": "/(.*)",
-      "destination": "https://robloxstudiobr.discloud.app/$1"
+      "source": "/:path*",
+      "destination": "https://robloxstudiobr.discloud.app/:path*"
     }
   ]
 }
